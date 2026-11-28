@@ -1,6 +1,6 @@
 # Machi (PSP) – English Translation Patch
 
-An unofficial English fan translation of **Machi (街)** for the PlayStation Portable.
+An unofficial English fan translation of ** Machi: Unmei no Kousaten -Tokubetsu Hen- (街)** for the PlayStation Portable.
 
 The goal of this project is to make Machi accessible to English-speaking players while preserving the original storytelling, character personalities, humor, and visual presentation.
 
